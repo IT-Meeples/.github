@@ -2,7 +2,8 @@
 
 Organisation defaults for every IT-Meeples repository that has no file of its own:
 
-- `ISSUE_TEMPLATE/`: issue forms for Epic, Feature, Task, Bug and ADR question.
+- `.github/ISSUE_TEMPLATE/`: issue forms for Epic, Feature, Task, Bug and ADR question. GitHub finds them
+  only in this folder; the pull request template may stay at the top level.
 - `pull_request_template.md`: the pull request template.
 
 GitHub uses these files only from a public repository named exactly `.github`. A repository with its own
