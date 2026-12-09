@@ -1,0 +1,27 @@
+name: Task
+description: Work for one pull request. Documentation tasks start their title with "docs:".
+type: Task
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What and why
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: The checkable result of the pull request.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: ADRs and documents
+      description: Linked decisions and documents.
+  - type: textarea
+    id: blockers
+    attributes:
+      label: Dependencies and blockers
+      description: What must happen before; add the label `blocked` while something blocks it.

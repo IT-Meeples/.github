@@ -1,0 +1,29 @@
+name: Feature
+description: A result someone can use.
+type: Feature
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What and why
+      description: What someone can do afterwards, and why it matters.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Checkable statements; the feature is done when all hold.
+      placeholder: "- A second request returns `304 Not Modified`."
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: ADRs and documents
+      description: Linked decisions and documents.
+  - type: textarea
+    id: blockers
+    attributes:
+      label: Dependencies and blockers
+      description: What must happen before; add the label `blocked` while something blocks it.

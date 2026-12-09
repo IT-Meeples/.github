@@ -1,0 +1,24 @@
+name: ADR question
+description: An ADR is unclear or wrong; the architecture owners answer before the next sync.
+type: Task
+labels: ["adr-question"]
+body:
+  - type: input
+    id: adr
+    attributes:
+      label: ADR
+      placeholder: "ADR-0018, section 3"
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What is unclear or wrong, and where it shows (code, document, discussion).
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: An answer or change you would suggest, if you have one.

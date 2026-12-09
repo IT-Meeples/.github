@@ -1,0 +1,32 @@
+name: Epic
+description: A goal of several weeks with sub-issues, often across repositories.
+type: Epic
+body:
+  - type: markdown
+    attributes:
+      value: |
+        An epic lives in the root repository. Its tasks are sub-issues, in the repository whose code changes.
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What the team reaches, and why it matters.
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: The result that closes the epic.
+    validations:
+      required: true
+  - type: textarea
+    id: parts
+    attributes:
+      label: Parts
+      description: The parts and the workstream of each; the sub-issues follow.
+  - type: textarea
+    id: sources
+    attributes:
+      label: ADRs and documents
+      description: Linked decisions and documents.
