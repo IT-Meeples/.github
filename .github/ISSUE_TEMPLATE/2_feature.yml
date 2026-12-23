@@ -1,29 +1,29 @@
 name: Feature
-description: A result someone can use.
+description: Ein Ergebnis, das jemand nutzen kann.
 type: Feature
 body:
   - type: textarea
     id: what
     attributes:
-      label: What and why
-      description: What someone can do afterwards, and why it matters.
+      label: Was und warum
+      description: Was jemand danach tun kann und warum es wichtig ist.
     validations:
       required: true
   - type: textarea
     id: acceptance
     attributes:
-      label: Acceptance criteria
-      description: Checkable statements; the feature is done when all hold.
-      placeholder: "- A second request returns `304 Not Modified`."
+      label: Akzeptanzkriterien
+      description: Prüfbare Aussagen; das Feature ist fertig, wenn alle zutreffen.
+      placeholder: "- Eine zweite Anfrage liefert `304 Not Modified`."
     validations:
       required: true
   - type: textarea
     id: sources
     attributes:
-      label: ADRs and documents
-      description: Linked decisions and documents.
+      label: ADRs und Dokumente
+      description: Verlinkte Entscheidungen und Dokumente.
   - type: textarea
     id: blockers
     attributes:
-      label: Dependencies and blockers
-      description: What must happen before; add the label `blocked` while something blocks it.
+      label: Abhängigkeiten und Blocker
+      description: Was vorher passieren muss; das Label `blocked` setzen, solange etwas blockiert.

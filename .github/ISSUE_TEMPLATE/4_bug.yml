@@ -1,35 +1,35 @@
 name: Bug
-description: Something that does not work as intended.
+description: Etwas funktioniert nicht wie vorgesehen.
 type: Bug
 body:
   - type: textarea
     id: actual
     attributes:
-      label: What happens
+      label: Was passiert
     validations:
       required: true
   - type: textarea
     id: expected
     attributes:
-      label: What should happen
+      label: Was passieren sollte
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
-      label: Steps to reproduce
+      label: Schritte zum Nachstellen
       placeholder: |
-        1. Open ...
-        2. Click ...
+        1. ... öffnen
+        2. Auf ... klicken
     validations:
       required: true
   - type: dropdown
     id: environment
     attributes:
-      label: Environment
+      label: Umgebung
       multiple: true
       options:
-        - Local
+        - Lokal
         - Staging
         - Production
     validations:
@@ -37,5 +37,5 @@ body:
   - type: textarea
     id: logs
     attributes:
-      label: Logs and screenshots
-      description: No secrets, tokens or personal data.
+      label: Logs und Screenshots
+      description: Keine Secrets, Tokens oder personenbezogenen Daten.
