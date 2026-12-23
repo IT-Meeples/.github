@@ -1,5 +1,5 @@
 name: ADR-Frage
-description: Ein ADR ist unklar oder falsch; die Architektur-Verantwortlichen antworten vor dem nächsten Sync.
+description: Ein ADR ist unklar oder falsch; die Architektur-Verantwortlichen antworten vor dem nächsten Team-Meeting.
 type: Task
 labels: ["adr-question"]
 body:
