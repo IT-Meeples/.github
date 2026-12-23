@@ -1,27 +1,27 @@
 name: Task
-description: Work for one pull request. Documentation tasks start their title with "docs:".
+description: Arbeit für einen Pull Request. Der Titel von Doku-Aufgaben beginnt mit "docs:".
 type: Task
 body:
   - type: textarea
     id: what
     attributes:
-      label: What and why
+      label: Was und warum
     validations:
       required: true
   - type: textarea
     id: done
     attributes:
-      label: Done when
-      description: The checkable result of the pull request.
+      label: Fertig, wenn
+      description: Das prüfbare Ergebnis des Pull Requests.
     validations:
       required: true
   - type: textarea
     id: sources
     attributes:
-      label: ADRs and documents
-      description: Linked decisions and documents.
+      label: ADRs und Dokumente
+      description: Verlinkte Entscheidungen und Dokumente.
   - type: textarea
     id: blockers
     attributes:
-      label: Dependencies and blockers
-      description: What must happen before; add the label `blocked` while something blocks it.
+      label: Abhängigkeiten und Blocker
+      description: Was vorher passieren muss; das Label `blocked` setzen, solange etwas blockiert.

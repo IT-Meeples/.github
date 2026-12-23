@@ -1,32 +1,32 @@
 name: Epic
-description: A goal of several weeks with sub-issues, often across repositories.
+description: Ein Ziel über mehrere Wochen mit Sub-Issues, oft in mehreren Repositories.
 type: Epic
 body:
   - type: markdown
     attributes:
       value: |
-        An epic lives in the root repository. Its tasks are sub-issues, in the repository whose code changes.
+        Ein Epic liegt im Root-Repository. Seine Aufgaben sind Sub-Issues in dem Repository, dessen Code sich ändert.
   - type: textarea
     id: goal
     attributes:
-      label: Goal
-      description: What the team reaches, and why it matters.
+      label: Ziel
+      description: Was das Team erreicht und warum es wichtig ist.
     validations:
       required: true
   - type: textarea
     id: done
     attributes:
-      label: Done when
-      description: The result that closes the epic.
+      label: Fertig, wenn
+      description: Das Ergebnis, mit dem das Epic abgeschlossen ist.
     validations:
       required: true
   - type: textarea
     id: parts
     attributes:
-      label: Parts
-      description: The parts and the workstream of each; the sub-issues follow.
+      label: Teile
+      description: Die Teile und der Workstream je Teil; die Sub-Issues folgen.
   - type: textarea
     id: sources
     attributes:
-      label: ADRs and documents
-      description: Linked decisions and documents.
+      label: ADRs und Dokumente
+      description: Verlinkte Entscheidungen und Dokumente.
